@@ -13,7 +13,7 @@
 5. On the Product Details tab > Booking Website field, enter a url. It can be anything, for example: https://www.simplevieweurope.com/, then click Save
 6. On the Channels tab, click in Actions > Add Channel, and add the one you’re working on, for example: the Visit Bristol channel
 7. Set the channel to Basic listing level and then click Save
-8. Style the button inside the ProductDetailHeader.less file, and test it goes to the url provided on the DMS, by applying display: none; to the class="BookingWebsiteLink" , and creating a new class we’ll call with JS afterwards, like so:
+8. Style the button inside the ProductDetailHeader.less file, and test it goes to the url provided on the DMS, by applying `display: none;` to the `class="BookingWebsiteLink"` , and creating a new class we’ll call with JS afterwards, like so:
 
 `&.BookingWebsiteLinkShow {
   display: inline-block;
