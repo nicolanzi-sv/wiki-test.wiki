@@ -5,6 +5,7 @@
  </item>
  <item name="bookonline"/>
  <item name="customhtml"><![CDATA[</div>]]></item>`
+
 3. Copy and paste the previous code block into all listing levels of the id="tabWebsiteBookNow" section of the site’s displays.xml file
 > Most likely, we will want it to display on the rightTopCol element
 4. On the DMS, search for an test product, and click on it
