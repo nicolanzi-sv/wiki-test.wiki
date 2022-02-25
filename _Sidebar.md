@@ -1,4 +1,4 @@
-**Wiki**
+**Simpleview Europe Web Team's Wiki**
 
 * [Home](https://github.com/nicolanzi-sv/wiki-test/wiki)
 
