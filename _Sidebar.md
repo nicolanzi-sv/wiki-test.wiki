@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/
+* [Home](https://github.com/nicolanzi-sv/wiki-test/wiki)
 
 Getting started on Windows
 
