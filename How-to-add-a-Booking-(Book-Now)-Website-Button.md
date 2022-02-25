@@ -1,11 +1,13 @@
 1. On the displays.xml file, search for `id="TOPGENERIC"` which will take you into the product details section, and the item you are looking for is <item name="bookonline" /> . This is the tag needed to pulling in the booking website from the DMS
 2. Add a class called "BookingWebsiteLink" around the item like so:
 
-`<item name="customhtml">
+`
+<item name="customhtml">
       <![CDATA[<div class="BookingWebsiteLink">]]>
  </item>
  <item name="bookonline"/>
- <item name="customhtml"><![CDATA[</div>]]></item>`
+ <item name="customhtml"><![CDATA[</div>]]></item>
+`
 
 3. Copy and paste the previous code block into all listing levels of the `id="tabWebsiteBookNow"` section of the site’s displays.xml file
 > Most likely, we will want it to display on the rightTopCol element
